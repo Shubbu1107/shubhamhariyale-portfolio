@@ -1,991 +1,415 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
 import profilePic from './Images/1736842935319.jpg'
-
-
-
-function App() {
-  return (
-    <div className="app">
-
-      <nav className="navbar">
-  <a href="#" className="logo">
-    SHUBHAM
-</a>
-
-       <div className="nav-links">
-
-    <a href="#about">About</a>
-
-    <a href="#experience">
-        Experience
-    </a>
-
-    <a href="#projects">
-        Projects
-    </a>
-
-    <a href="#skills">
-        Skills
-    </a>
-
-    <a href="#contact">
-        Contact
-    </a>
-
-</div>
-      </nav>
-
-      <section className="hero">
-
-        <div className="hero-image">
-
-          {/* Replace this with your photo later */}
-          <div className="profile-card">
-            <img
-              src={profilePic}
-              alt="profile"
-            />
-          </div>
-
-        </div>
-
-        <div className="hero-content">
-
-         <div className="status">
-    🟢 Open to Graduate Software Engineer Opportunities
-</div>
-
-<p className="intro">
-    👋 Hello, I'm
-</p>
-
-          <h1>
-            Shubham <span>Hariyale</span>
-          </h1>
-
-          <h2>
-            Software Engineer | .NET Developer
-          </h2>
-
-          <div className="education">
-            MSc Advanced Computer Science (Distinction)
-            <br />
-            University of Leicester
-          </div>
-
-          {/* <p className="description">
-            Building scalable enterprise software,
-            backend systems and APIs using C#,
-            ASP.NET Core, SQL Server and modern
-            software engineering practices.
-          </p> */}
-<div className="stats">
-
-    <div className="stat-card">
-        <h3>1+</h3>
-        <p>Years Experience</p>
-    </div>
-
-    <div className="stat-card">
-        <h3>4+</h3>
-        <p>Projects Built</p>
-    </div>
-
-    <div className="stat-card">
-        <h3>MSc</h3>
-        <p>Distinction</p>
-    </div>
-
-</div>
-
-          <div className="buttons">
-           <a
-    href="#projects"
-    className="primary-btn"
->
-    View Projects
-</a>
-
-        <a
-    href="/Shubham_Hariyale_Software_Engineer_CV.pdf"
-    download
-    className="secondary-btn"
->
-    Download CV
-</a>
-          </div>
-
-          <div className="socials">
-
-    <a
-        href="https://github.com/Shubbu1107"
-        target="_blank"
-    >
-        🐙 GitHub
-    </a>
-
-    <a
-    href="https://linkedin.com/in/shubhamhariyale"
-    target="_blank"
-    rel="noreferrer"
->
-    💼 LinkedIn
-</a>
-
-
-    <a
-        href="mailto:shubham.hariyale.uk@gmail.com"
-    >
-        ✉️ Email
-    </a>
-
-</div>
-        </div>
-
-      </section>
-
-
-{/* ENGINEERING JOURNEY */}
-
-<section className="journey-section" id="journey">
-
-  <h2 className="section-title">
-    Engineering Journey
-  </h2>
-
-  <p className="section-subtitle">
-    From Computer Science student to Software Engineer and international postgraduate.
-  </p>
-
-  <div className="timeline">
-
-    {/* BSC */}
-
-    <div className="timeline-item">
-
-      <div className="timeline-dot"></div>
-
-      <div className="timeline-content">
-
-        <div className="timeline-badge">
-          2018 – 2021
-        </div>
-
-        <h3>BSc Computer Science</h3>
-
-        <h4>Devi Ahilya Vishwavidyalaya • Indore, India </h4>
-
-        <p>
-          Built strong foundations in software engineering,
-          programming, databases and computer science.
-        </p>
-
-        <ul>
-          <li>✓ Data Structures & Algorithms</li>
-          <li>✓ Database Systems</li>
-          <li>✓ Software Engineering</li>
-          <li>✓ Programming Fundamentals</li>
-        </ul>
-
-        <div className="tech-tags">
-          <span>C</span>
-          <span>c++</span>
-          <span>Java</span>
-          <span>SQL</span>
-        </div>
-
-      </div>
-
-    </div>
-
-
-
-    {/* MBA */}
-
-    <div className="timeline-item">
-
-      <div className="timeline-dot"></div>
-
-      <div className="timeline-content">
-
-        <div className="timeline-badge">
-          2021 – 2023
-        </div>
-
-        <h3>MBA Marketing & Business Analytics</h3>
-
-        <h4>Devi Ahilya Vishwavidyalaya • Indore, India </h4>
-
-        <p>
-          Combined technology with business strategy,
-          analytics and decision making.
-        </p>
-
-        <ul>
-          <li>✓ Business Analytics</li>
-          <li>✓ Strategic Management</li>
-          <li>✓ Data Analysis</li>
-          <li>✓ Business Intelligence</li>
-        </ul>
-
-        <div className="tech-tags">
-          <span>Analytics</span>
-        
-          <span>Power BI</span>
-          <span>tableau</span>
-        </div>
-
-      </div>
-
-    </div>
-
-
-
-    {/* JOB */}
-
-    <div className="timeline-item">
-
-      <div className="timeline-dot"></div>
-
-      <div className="timeline-content">
-
-        <div className="timeline-badge">
-          Apr 2023 – Aug 2024
-        </div>
-
-        <h3>Software Developer (.NET)</h3>
-
-        <h4>Osiya Tech • Indore, India</h4>
-
-        <p>
-          Worked professionally as a .NET developer building
-          enterprise applications.
-        </p>
-
-        <ul>
-          <li>✓ Developed enterprise ASP.NET applications</li>
-          <li>✓ Built REST APIs and backend services</li>
-          <li>✓ Designed and optimized SQL Server databases</li>
-          <li>✓ Worked in Agile Scrum teams</li>
-          <li>✓ Supported production deployments</li>
-        </ul>
-
-        <div className="tech-tags">
-          <span>C#</span>
-          <span>ASP.NET</span>
-          <span>SQL Server</span>
-          <span>REST API</span>
-        </div>
-
-      </div>
-
-    </div>
-
-
-
-    {/* UK */}
-
-    
-
-    {/* MSC */}
-
-    <div className="timeline-item current">
-
-      <div className="timeline-dot"></div>
-
-      <div className="timeline-content">
-
-        <div className="timeline-badge">
-          Jan 2025 – Jun 2026
-        </div>
-
-        <h3>MSc Advanced Computer Science</h3>
-
-        <h4>University of Leicester • Distinction</h4>
-
-        <p>
-          Specialized in software engineering,
-          cloud computing, AI and big data.
-        </p>
-
-        <ul>
-          <li>✓ Dissertation Project</li>
-          <li>✓ Artificial Intelligence</li>
-          <li>✓ Big Data Analytics</li>
-          <li>✓ Cloud Engineering</li>
-          <li>✓ Software Quality Assurance</li>
-        </ul>
-
-        <div className="tech-tags">
-          <span>Python</span>
-          <span>AI</span>
-          <span>Big Data</span>
-          <span>Cloud</span>
-          <span>
-            c#
-          </span>
-        </div>
-
-      </div>
-
-    </div>
-
-
-
-    {/* DISSERTATION */}
-
-    <div className="timeline-item highlight">
-
-      <div className="timeline-dot"></div>
-
-      <div className="timeline-content">
-
-        <div className="timeline-badge">
-          Feb 2026 – May 2026
-        </div>
-
-        <h3>MSc Dissertation Project</h3>
-
-        <h4>Stock Control Management System</h4>
-
-        <p>
-          Designed and developed a full-stack inventory
-          management platform using modern enterprise technologies.
-        </p>
-
-        <ul>
-          <li>✓ ASP.NET Core backend</li>
-          <li>✓ SQL Server database</li>
-          <li>✓ Authentication system</li>
-          <li>✓ Reporting dashboard</li>
-          <li>✓ Inventory management</li>
-        </ul>
-
-        <div className="tech-tags">
-          <span>ASP.NET Webforms</span>
-          <span>C#</span>
-          <span>SQL Server</span>
-          <span>REST APIs</span>
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-{/* ABOUT */}
-{/*  jsu test
-<section className="section">
-    <h2 className="section-title">About Me</h2>
-
-    <div className="about-card">
-        <p>
-            I'm a Software Engineer with over one year of commercial
-            experience developing enterprise applications using
-            C#, ASP.NET Core, SQL Server and REST APIs.
-
-            Recently graduated with an MSc in Advanced Computer
-            Science (Distinction) from the University of Leicester,
-            I enjoy building scalable backend systems,
-            solving complex problems and learning modern
-            software engineering technologies.
-        </p>
-    </div>
-</section> */}
-
-{/* ABOUT */}
-
-{/* ABOUT */}
-<section className="about-section" id="about">
-
-    <div className="section-header">
-
-        <h2>About Me</h2>
-
-        <p>
-            Software Engineer specializing in enterprise backend
-            development using Microsoft technologies.
-        </p>
-
-    </div>
-
-
-    <div className="about-wrapper">
-
-        {/* LEFT SIDE */}
-
-        <div className="about-main">
-
-            <div className="about-card">
-
-                <h3>
-                    Building scalable backend systems and
-                    enterprise applications.
-                </h3>
-
-                <p>
-                    I am a Software Engineer with over one year of
-                    professional experience developing enterprise
-                    applications using C#, ASP.NET and SQL Server.
-                </p>
-
-                <p>
-                    After completing degrees in Computer Science and
-                    Business Analytics in India, I worked professionally
-                    as a .NET Developer before pursuing an MSc in
-                    Advanced Computer Science at the University of Leicester.
-                </p>
-
-                <p>
-                    My interests include backend engineering,
-                    enterprise software development,
-                    database systems and scalable applications.
-                </p>
-
-            </div>
-
-
-            {/* STATS */}
-
-            <div className="about-stats">
-
-                <div className="about-stat">
-                    <h3>1+</h3>
-                    <p>Years Experience</p>
-                </div>
-
-                <div className="about-stat">
-                    <h3>3</h3>
-                    <p>Degrees</p>
-                </div>
-
-                <div className="about-stat">
-                    <h3>4+</h3>
-                    <p>Projects</p>
-                </div>
-
-                <div className="about-stat">
-                    <h3>MSc</h3>
-                    <p>Distinction</p>
-                </div>
-
-            </div>
-
-        </div>
-
-
-        {/* RIGHT SIDE */}
-
-        <div className="about-sidebar">
-
-            <div className="about-card">
-
-                <h3>Professional Snapshot</h3>
-
-                <div className="snapshot-item">
-                    <span>Experience</span>
-                    <strong>1+ Years</strong>
-                </div>
-
-                <div className="snapshot-item">
-                    <span>Specialization</span>
-                    <strong>.NET Backend</strong>
-                </div>
-
-                <div className="snapshot-item">
-                    <span>Education</span>
-                    <strong>MSc Distinction</strong>
-                </div>
-
-                <div className="snapshot-item">
-                    <span>Location</span>
-                    <strong>Leicester, UK</strong>
-                </div>
-
-            </div>
-
-
-            <div className="about-card">
-
-                <h3>Core Technology</h3>
-
-                <div className="tech-stack">
-                    <span>C#</span>
-                    <span>ASP.NET</span>
-                    <span>ASP.NET Core</span>
-                    <span>SQL Server</span>
-                    <span>REST API</span>
-                    <span>Entity Framework</span>
-                    <span>Git</span>
-                    <span>Azure</span>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-    {/* HIGHLIGHTS */}
-
-    <div className="about-card highlights">
-
-        <h3>Highlights</h3>
-
-        <ul>
-            <li>✓ Commercial software experience</li>
-            <li>✓ Technical + business background</li>
-            <li>✓ International postgraduate education</li>
-            <li>✓ Enterprise application development</li>
-            <li>✓ Strong backend engineering focus</li>
-        </ul>
-
-    </div>
-
-</section>
-
-{/* EXPERIENCE */}
-<section className="experience-section" id="experience">
-
-    <h2 className="section-title">
-        Experience
-    </h2>
-
-    <div className="experience-card">
-
-        <div className="experience-header">
-
-            <div>
-                <h3>
-                    Software Developer (.NET)
-                </h3>
-
-                <h4>
-                    Osiya Tech • Indore, India
-                </h4>
-            </div>
-
-            <div className="experience-date">
-                Apr 2023 – Aug 2024
-            </div>
-
-        </div>
-
-        <ul>
-            <li>
-                Developed enterprise applications using
-                C#, ASP.NET and SQL Server.
-            </li>
-
-            <li>
-                Built REST APIs and backend services.
-            </li>
-
-            <li>
-                Designed and optimized SQL databases.
-            </li>
-
-            <li>
-                Resolved production issues and maintained
-                enterprise software.
-            </li>
-
-            <li>
-                Collaborated within Agile Scrum teams.
-            </li>
-        </ul>
-
-        <div className="experience-tech">
-
-            <span>C#</span>
-            <span>ASP.NET</span>
-            <span>SQL Server</span>
-            <span>REST API</span>
-            <span>Git</span>
-
-        </div>
-
-    </div>
-
-</section>
-<section className="projects-section" id="projects">
-
-    <div className="section-header">
-
-        <h2>Projects</h2>
-
-        <p>
-            Selected software engineering projects demonstrating
-            enterprise development, backend engineering and
-            full-stack application development.
-        </p>
-
-    </div>
-
-    <div className="projects-grid">
-
-        {/* SGH */}
-
-        <div className="project-card">
-
-            <div className="project-badge">
-                Production Website
-            </div>
-
-            <h3>
-                Shubham Glass House
-            </h3>
-
-            <p>
-                Developed a modern business website and management
-                platform for an aluminium and glass enterprise.
-            </p>
-
-            <ul>
-                <li>✓ Responsive user interface</li>
-                <li>✓ Product showcase</li>
-                <li>✓ Admin management</li>
-                <li>✓ Database integration</li>
-                <li>✓ Business branding</li>
-            </ul>
-
-            <div className="project-tech">
-                <span>ASP.NET Core</span>
-                <span>C#</span>
-                <span>SQL Server</span>
-                <span>Bootstrap</span>
-                <span>JavaScript</span>
-            </div>
-
-            <div className="project-links">
-
-                <a
-                    href="https://shubhamglasshouse.com"
-                    target="_blank"
-                >
-                    Live Site
-                </a>
-
-                <a
-                    href="https://github.com/Shubbu1107/ShubhamGlassHouse"
-                    target="_blank"
-                >
-                    GitHub
-                </a>
-
-            </div>
-
-        </div>
-
-        {/* DISSERTATION */}
-
-        <div className="project-card">
-
-            <div className="project-badge">
-                MSc Dissertation • May 2026
-            </div>
-
-            <h3>
-                Stock Control Management System
-            </h3>
-
-            <p>
-                Designed and developed a full-stack inventory
-                management platform for stock tracking,
-                supplier management and reporting using
-                Microsoft technologies.
-            </p>
-
-            <ul>
-                <li>✓ Inventory management operations</li>
-                <li>✓ Supplier and stock tracking</li>
-                <li>✓ Authentication system</li>
-                <li>✓ Reporting dashboard</li>
-                <li>✓ SQL Server database design</li>
-            </ul>
-
-            <div className="project-tech">
-                <span>ASP.NET Web Forms</span>
-                <span>C#</span>
-                <span>SQL Server</span>
-                <span>ADO.NET</span>
-
-            </div>
-
-            <div className="project-links">
-
-                {/* <a href="#">
-                    View Details
-                </a> */}
-
-                <a href="https://github.com/Shubbu1107/Stock-management-system-">
-                    GitHub
-                </a>
-
-            </div>
-
-        </div>
-
-
-        {/* MSLR */}
-
-        <div className="project-card">
-
-            <div className="project-badge">
-                University Project
-            </div>
-
-            <h3>
-                MSLR Voting Platform
-            </h3>
-
-            <p>
-                Developed a secure web-based voting application
-                as part of the Mobile and Web Application module
-                at the University of Leicester.
-            </p>
-
-            <ul>
-                <li>✓ User authentication</li>
-                <li>✓ Secure voting functionality</li>
-                <li>✓ ASP.NET Web API backend</li>
-                <li>✓ Database integration</li>
-                <li>✓ Responsive web interface</li>
-            </ul>
-
-            <div className="project-tech">
-                <span>ASP.NET Core</span>
-                <span>Web API</span>
-                <span>C#</span>
-                <span>SQL Server</span>
-                <span>JavaScript</span>
-            </div>
-
-            <div className="project-links">
-
-                {/* <a href="#">
-                    View Details
-                </a> */}
-
-                <a href="https://github.com/Shubbu1107/MSLR.web">
-                    GitHub
-                </a>
-
-            </div>
-
-        </div>
-
-
-        {/* INVENTORY */}
-
-        {/* <div className="project-card">
-
-            <div className="project-badge">
-                Professional Project
-            </div>
-
-            <h3>
-                Inventory Management System
-            </h3>
-
-            <p>
-                Developed and maintained inventory management
-                functionality during my early professional
-                experience at OsiyaTech.
-            </p>
-
-            <ul>
-                <li>✓ Product management</li>
-                <li>✓ Database operations</li>
-                <li>✓ CRUD functionality</li>
-                <li>✓ SQL optimization</li>
-                <li>✓ Production support</li>
-            </ul>
-
-            <div className="project-tech">
-                <span>ASP.NET MVC</span>
-                <span>C#</span>
-                <span>SQL Server</span>
-                <span>Entity Framework</span>
-                <span>REST API</span>
-            </div>
-
-            <div className="project-links">
-
-                <a href="#">
-                    Enterprise Project
-                </a>
-
-            </div>
-
-        </div> */}
-
-
-    </div>
-
-</section>
-{/* TECHNICAL SKILLS */}
-
-<section className="skills-section" id="skills">
-
-    <h2 className="section-title">
-        Technical Skills
-    </h2>
-
-    <p className="section-subtitle">
-        Technologies and tools used across enterprise software development.
-    </p>
-
-    <div className="skills-grid">
-
-        <div className="skill-card">
-            <h3>Backend Development</h3>
-
-            <div className="skill-tags">
-                <span>C#</span>
-                <span>.NET Framework</span>
-                <span>ASP.NET MVC</span>
-                <span>ASP.NET Core</span>
-                <span>Web API</span>
-                <span>REST APIs</span>
-                <span>Entity Framework</span>
-                <span>LINQ</span>
-            </div>
-        </div>
-
-        <div className="skill-card">
-            <h3>Database</h3>
-
-            <div className="skill-tags">
-                <span>SQL Server</span>
-                <span>MySQL</span>
-                <span>Stored Procedures</span>
-                <span>Database Design</span>
-                <span>Query Optimization</span>
-            </div>
-        </div>
-
-        <div className="skill-card">
-            <h3>Frontend</h3>
-
-            <div className="skill-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>Bootstrap</span>
-            </div>
-        </div>
-
-        <div className="skill-card">
-            <h3>Tools & Platforms</h3>
-
-            <div className="skill-tags">
-                <span>Git</span>
-                <span>GitHub</span>
-                <span>Visual Studio</span>
-                <span>IIS</span>
-                <span>Azure</span>
-            </div>
-        </div>
-
-        <div className="skill-card">
-            <h3>Software Engineering</h3>
-
-            <div className="skill-tags">
-                <span>OOP</span>
-                <span>SOLID Principles</span>
-                <span>Agile Scrum</span>
-                <span>Design Patterns</span>
-            </div>
-        </div>
-
-        <div className="skill-card">
-            <h3>Additional Technologies</h3>
-
-            <div className="skill-tags">
-                <span>Python</span>
-                <span>PyTorch</span>
-                <span>Power BI</span>
-                <span>Big Data Analytics</span>
-            </div>
-        </div>
-
-    </div>
-
-</section>
-
-{/* FOOTER */}
-
-{/* FOOTER */}
-
-<footer className="footer" id="contact">
-
-    <div className="footer-content">
-
-        <h2>
-            Let's Build Something Great
-        </h2>
-
-        <p className="footer-text">
-            I'm currently seeking Graduate Software Engineer and
-            Junior .NET Developer opportunities in the UK.
-        </p>
-
-        <div className="footer-links">
-
-            <a
-                href="mailto:shubham.hariyale.uk@gmail.com"
-                target="_blank"
-            >
-                ✉️ Email
-            </a>
-
-            <a
-                href="https://linkedin.com/in/shubhamhariyale"
-                target="_blank"    rel="noreferrer"
-            >
-                💼 LinkedIn
-            </a>
-
-            <a
-                href="https://github.com/Shubbu1107"
-                target="_blank"
-            >
-                🐙 GitHub
-            </a>
-
-        </div>
-
-        <div className="footer-info">
-
-            <p>
-                📍 Leicester, United Kingdom
-            </p>
-
-            <p>
-                MSc Advanced Computer Science (Distinction)
-            </p>
-
-        </div>
-
-    </div>
-
-    <div className="footer-bottom">
-        © 2026 Shubham Hariyale • Software Engineer | .NET Developer
-    </div>
-
-</footer>
-    </div>
-  );
+import './App.css'
+
+const links = {
+  cv: '/Shubham_Hariyale_Software_Engineer_CV.pdf',
+  github: 'https://github.com/Shubbu1107',
+  linkedin: 'https://www.linkedin.com/in/shubhamhariyale/',
+  email: 'mailto:shubham.hariyale.uk@gmail.com',
+  stock: 'https://github.com/Shubbu1107/Stock-management-system-',
+  glass: 'https://shubhamglasshouse.com/',
+  glassSource: 'https://github.com/Shubbu1107/ShubhamGlassHouse',
+  voting: 'https://github.com/Shubbu1107/MSLR.web',
 }
 
-export default App;
+const navigation = [
+  ['projects', 'Projects'],
+  ['experience', 'Experience'],
+  ['skills', 'Skills'],
+  ['education', 'Education'],
+  ['about', 'About'],
+  ['contact', 'Contact'],
+]
+
+const projectScreenshots = import.meta.glob(
+  './assets/projects/*.{png,jpg,jpeg,webp}',
+  { eager: true, query: '?url', import: 'default' },
+)
+
+const skillGroups = [
+  {
+    title: 'Commercial experience',
+    description: 'Technologies used during my software developer role.',
+    skills: ['C#', '.NET Framework', 'ASP.NET', 'Web API', 'REST APIs', 'SQL Server', 'T-SQL', 'WCF', 'WPF / XAML', 'IIS', 'Git'],
+  },
+  {
+    title: 'Academic and personal projects',
+    description: 'Technologies applied through university and business projects.',
+    skills: ['ASP.NET Core', 'ASP.NET Web Forms', 'ADO.NET', 'Entity Framework Core', 'LINQ', 'HTML / CSS', 'JavaScript', 'React', 'RBAC', 'Database transactions'],
+  },
+  {
+    title: 'Engineering practices',
+    description: 'Approaches used or studied through development work and the MSc.',
+    skills: ['Object-oriented programming', 'SOLID', 'Database design', 'Debugging', 'API integration', 'Agile', 'Software testing', 'Postman', 'Swagger / OpenAPI'],
+  },
+  {
+    title: 'Developing skills',
+    description: 'Foundational knowledge I am actively strengthening.',
+    skills: ['Azure', 'Docker', 'CI/CD', 'Unit and integration testing', 'Python', 'LLMs'],
+  },
+]
+
+const qualifications = [
+  {
+    degree: 'MSc Advanced Computer Science',
+    institution: 'University of Leicester, UK',
+    dates: 'January 2025 – June 2026',
+    highlight: 'Distinction',
+    description: 'Dissertation: Stock Control Management System. Studied internet and cloud computing, mobile and web applications, agile cloud automation, advanced C++, big data and predictive analytics, and UX.',
+  },
+  {
+    degree: 'MBA Marketing & Business Analytics',
+    institution: 'Acropolis Institute of Technology and Research, India',
+    dates: '2021 – 2023',
+    description: 'Business analysis, analytics, strategy and understanding business requirements.',
+  },
+  {
+    degree: 'BSc Computer Science',
+    institution: 'Devi Ahilya Vishwavidyalaya, India',
+    dates: '2018 – 2021',
+    description: 'Programming, algorithms, data structures, database systems and software engineering foundations.',
+  },
+]
+
+function ExternalLink({ href, children, className = '' }) {
+  return (
+    <a className={className} href={href} target="_blank" rel="noopener noreferrer">
+      {children}<span className="external-mark" aria-hidden="true">↗</span>
+    </a>
+  )
+}
+
+function Tags({ items }) {
+  return (
+    <ul className="tags" aria-label="Technologies and skills">
+      {items.map(item => <li key={item}>{item}</li>)}
+    </ul>
+  )
+}
+
+function SectionHeading({ id, title, description }) {
+  return (
+    <div className="section-heading">
+      <h2 id={id}>{title}</h2>
+      {description && <p>{description}</p>}
+    </div>
+  )
+}
+
+function ProjectScreenshot({ name, alt, caption }) {
+  const asset = Object.entries(projectScreenshots).find(([path]) =>
+    path.split('/').pop().split('.').slice(0, -1).join('.') === name,
+  )
+  if (!asset) return null
+
+  return (
+    <figure className="project-screenshot">
+      <a href={asset[1]} target="_blank" rel="noopener noreferrer" aria-label={`View full image: ${alt}`}>
+        <img src={asset[1]} alt={alt} loading="lazy" decoding="async" />
+      </a>
+      <figcaption>{caption} <span>Open full image ↗</span></figcaption>
+    </figure>
+  )
+}
+
+function Header() {
+  const [menuOpen, setMenuOpen] = useState(false)
+
+  return (
+    <header className="site-header">
+      <div className="shell header-inner">
+        <a className="brand" href="#home" aria-label="Shubham Hariyale, home" onClick={() => setMenuOpen(false)}>
+          <span className="brand-mark" aria-hidden="true">SH</span>
+          <span>Shubham Hariyale</span>
+        </a>
+        <button
+          type="button"
+          className="menu-toggle"
+          aria-expanded={menuOpen}
+          aria-controls="site-navigation"
+          aria-label={menuOpen ? 'Close navigation' : 'Open navigation'}
+          onClick={() => setMenuOpen(open => !open)}
+        >
+          <span aria-hidden="true">{menuOpen ? '✕' : '☰'}</span>
+        </button>
+        <nav id="site-navigation" aria-label="Main navigation" className={`site-nav ${menuOpen ? 'is-open' : ''}`}>
+          {navigation.map(([id, label]) => (
+            <a key={id} href={`#${id}`} onClick={() => setMenuOpen(false)}>{label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+  )
+}
+
+function Hero() {
+  return (
+    <section className="hero shell" id="home" aria-labelledby="hero-title">
+      <div className="hero-content">
+        <p className="availability"><span aria-hidden="true" />Open to junior and graduate software engineering roles</p>
+        <h1 id="hero-title">Shubham <span>Hariyale</span></h1>
+        <p className="hero-role">Software Engineer (.NET)</p>
+        <p className="hero-description">
+          I build reliable backend services, REST APIs and database-driven business applications using C# and SQL Server.
+        </p>
+        <dl className="hero-credentials">
+          <div>
+            <dt>Commercial experience</dt>
+            <dd>16 months</dd>
+          </div>
+          <div>
+            <dt>University of Leicester</dt>
+            <dd>MSc Distinction</dd>
+          </div>
+          <div>
+            <dt>Based in</dt>
+            <dd>Leicester, UK</dd>
+          </div>
+        </dl>
+        <div className="actions">
+          <a className="button primary" href="#projects">View engineering projects <span aria-hidden="true">↓</span></a>
+          <a className="button secondary" href={links.cv} download>Download CV</a>
+        </div>
+        <div className="hero-links">
+          <ExternalLink href={links.github}>GitHub</ExternalLink>
+          <ExternalLink href={links.linkedin}>LinkedIn</ExternalLink>
+          <a href={links.email}>Email</a>
+        </div>
+      </div>
+      <div className="hero-portrait">
+        <img src={profilePic} alt="Shubham Hariyale" width="350" height="350" />
+      </div>
+    </section>
+  )
+}
+
+function Projects() {
+  return (
+    <section className="section shell" id="projects" aria-labelledby="projects-title">
+      <SectionHeading id="projects-title" title="Engineering projects" description="Three projects demonstrating my approach to software development, business workflows and database integrity." />
+
+      <article className="project-card featured-project" aria-labelledby="stock-title">
+        <div className="project-intro">
+          <p className="project-type">MSc dissertation · May 2026</p>
+          <h3 id="stock-title">Stock Control Management System</h3>
+          <p>A multi-user inventory application for small and medium-sized enterprises, designed to maintain accurate stock balances across purchasing, sales and operational workflows.</p>
+          <Tags items={['C#', 'ASP.NET Web Forms', '.NET Framework', 'SQL Server', 'ADO.NET']} />
+        </div>
+
+        <div className="case-study-grid">
+          <ProjectScreenshot
+            name="stock-control-dashboard"
+            alt="Stock Control application dashboard with inventory indicators, sales and purchase charts, and management navigation"
+            caption="MSc application dashboard in the development environment."
+          />
+          <div className="case-study-text">
+            <h4>Engineering challenge</h4>
+            <p>Maintain data consistency when users perform multiple stock operations and approvals.</p>
+            <h4>Implemented functionality</h4>
+            <ul className="feature-list">
+              <li>Purchase and sales orders, stock reservations and approval workflows</li>
+              <li>Returns, adjustments and a stock movement ledger</li>
+              <li>Role-based access: SuperAdmin, Admin, Staff and Auditor</li>
+              <li>Database transactions, validation and audit logging</li>
+              <li>Low-stock alerts and reporting dashboards</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="architecture">
+          <h4>Layered application architecture</h4>
+          <ol className="architecture-flow">
+            <li><strong>Presentation</strong><span>ASP.NET Web Forms</span></li>
+            <li><strong>Business logic</strong><span>Services and workflows</span></li>
+            <li><strong>Data access</strong><span>ADO.NET</span></li>
+            <li><strong>Persistence</strong><span>SQL Server</span></li>
+          </ol>
+        </div>
+
+        <details className="technical-details">
+          <summary>Technical decisions and validation</summary>
+          <div className="details-body">
+            <p><strong>Data integrity:</strong> Stock reservations and transactional validation help prevent invalid stock operations and duplicate approvals.</p>
+            <p><strong>Access control:</strong> User roles separate operational, administrative and audit responsibilities.</p>
+            <p><strong>Validation:</strong> I compared expected inventory quantities with recorded stock movements and tested rejected operations.</p>
+          </div>
+        </details>
+
+        <div className="project-actions">
+          <ExternalLink href={links.stock} className="button primary">View source code</ExternalLink>
+        </div>
+      </article>
+
+      <div className="project-grid">
+        <article className="project-card" aria-labelledby="sgh-title">
+          <p className="project-type">Live business website</p>
+          <h3 id="sgh-title">Shubham Glass House</h3>
+          <p>Deployed website for an aluminium and glass enterprise, covering service information, customer enquiries and database-driven business functionality.</p>
+          <ProjectScreenshot name="shubham-glass-house" alt="Shubham Glass House homepage" caption="Live business website homepage." />
+          <h4>Business and delivery</h4>
+          <ul className="feature-list">
+            <li>Responsive website and customer enquiry workflow</li>
+            <li>Database integration and hosting configuration</li>
+            <li>Deployment and ongoing maintenance</li>
+          </ul>
+          <p className="project-note">AI-assisted development: used coding tools to support implementation, configuration and deployment.</p>
+          <Tags items={['C#', 'SQL Server', 'Web development', 'IIS']} />
+          <div className="project-actions">
+            <ExternalLink href={links.glass} className="button primary">Live website</ExternalLink>
+            <ExternalLink href={links.glassSource} className="button secondary">Source code</ExternalLink>
+          </div>
+        </article>
+
+        <article className="project-card" aria-labelledby="voting-title">
+          <p className="project-type">University module project</p>
+          <h3 id="voting-title">MSLR Voting Platform</h3>
+          <p>A web-based referendum voting application developed as part of the Mobile and Web Applications module at the University of Leicester.</p>
+          <ProjectScreenshot name="mslr-voting" alt="MSLR online referendum voting application" caption="University module project." />
+          <h4>Implemented functionality</h4>
+          <ul className="feature-list">
+            <li>User authentication and role-based access</li>
+            <li>Backend API functionality and database integration</li>
+            <li>Voting workflows and database-driven result processing</li>
+            <li>Responsive web interface</li>
+          </ul>
+          <Tags items={['C#', 'ASP.NET Core', 'Web API', 'SQL Server', 'JavaScript']} />
+          <div className="project-actions">
+            <ExternalLink href={links.voting} className="button secondary">View source code</ExternalLink>
+          </div>
+        </article>
+      </div>
+      <p className="more-projects"><ExternalLink href={links.github}>Explore my GitHub repositories</ExternalLink></p>
+    </section>
+  )
+}
+
+function Experience() {
+  return (
+    <section className="section shell" id="experience" aria-labelledby="experience-title">
+      <SectionHeading id="experience-title" title="Professional experience" description="Commercial software development and transferable UK workplace experience." />
+      <article className="experience-card">
+        <div className="experience-header">
+          <div>
+            <h3>Software Developer (.NET)</h3>
+            <p className="company">OsiyaTech · Indore, India</p>
+          </div>
+          <p className="date">April 2023 – August 2024</p>
+        </div>
+        <ul className="feature-list">
+          <li>Developed and maintained business applications using C#, ASP.NET, Web API and SQL Server.</li>
+          <li>Built and integrated REST APIs to support communication between applications and business systems.</li>
+          <li>Developed SQL queries, stored procedures and database components for business workflows.</li>
+          <li>Investigated defects, performed root-cause analysis and supported production issue resolution.</li>
+          <li>Contributed to testing, IIS deployments and maintenance, using Git in collaborative development workflows.</li>
+        </ul>
+        <Tags items={['C#', 'ASP.NET', 'Web API', 'REST APIs', 'SQL Server', 'T-SQL', 'Git', 'IIS']} />
+      </article>
+      <article className="experience-card secondary-experience">
+        <div className="experience-header">
+          <div>
+            <h3>Store Supervisor</h3>
+            <p className="company">Gelato Village · Leicester, UK</p>
+          </div>
+          <p className="date">August 2026 – Present</p>
+        </div>
+        <p>Progressed from Barista &amp; Customer Service Assistant to Supervisor, developing leadership, communication, teamwork and operational problem-solving skills.</p>
+      </article>
+    </section>
+  )
+}
+
+function Skills() {
+  return (
+    <section className="section shell" id="skills" aria-labelledby="skills-title">
+      <SectionHeading id="skills-title" title="Technical skills" description="A clear distinction between commercial work, project experience and skills I am still developing." />
+      <div className="skills-grid">
+        {skillGroups.map(group => (
+          <article className="skill-card" key={group.title}>
+            <h3>{group.title}</h3>
+            <p>{group.description}</p>
+            <Tags items={group.skills} />
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function Education() {
+  return (
+    <section className="section shell" id="education" aria-labelledby="education-title">
+      <SectionHeading id="education-title" title="Education" />
+      <div className="education-list">
+        {qualifications.map(item => (
+          <article className="education-card" key={item.degree}>
+            <div className="education-title">
+              <div>
+                <h3>{item.degree}</h3>
+                <p className="company">{item.institution}</p>
+              </div>
+              <p className="date">{item.dates}</p>
+            </div>
+            {item.highlight && <p className="qualification-highlight">{item.highlight}</p>}
+            <p>{item.description}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+function About() {
+  return (
+    <section className="section shell" id="about" aria-labelledby="about-title">
+      <SectionHeading id="about-title" title="About me" />
+      <div className="about-card">
+        <p>I am a .NET software engineer with 16 months of commercial development experience and an MSc in Advanced Computer Science with Distinction from the University of Leicester.</p>
+        <p>I enjoy understanding business requirements and building reliable software around them. My background in computer science and business analytics helps me connect technical implementation with practical business needs.</p>
+        <p>My current focus is strengthening modern ASP.NET Core development, testing, cloud deployment and backend system design. I am based in Leicester and open to relocation across the UK.</p>
+      </div>
+    </section>
+  )
+}
+
+function Contact() {
+  return (
+    <section className="contact-section" id="contact" aria-labelledby="contact-title">
+      <div className="shell contact-inner">
+        <h2 id="contact-title">Let's connect</h2>
+        <p>I'm open to junior and graduate software engineer, .NET developer and backend developer opportunities across the UK.</p>
+        <div className="actions">
+          <a className="button primary" href={links.email}>Email me</a>
+          <ExternalLink className="button secondary" href={links.linkedin}>LinkedIn</ExternalLink>
+          <ExternalLink className="button secondary" href={links.github}>GitHub</ExternalLink>
+          <a className="button secondary" href={links.cv} download>Download CV</a>
+        </div>
+        <p className="contact-email"><a href={links.email}>shubham.hariyale.uk@gmail.com</a></p>
+      </div>
+    </section>
+  )
+}
+
+export default function App() {
+  return (
+    <>
+      <a href="#main" className="skip-link">Skip to main content</a>
+      <Header />
+      <main id="main">
+        <Hero />
+        <Projects />
+        <Experience />
+        <Skills />
+        <Education />
+        <About />
+        <Contact />
+      </main>
+      <footer className="site-footer">
+        <div className="shell footer-inner">
+          <p>© {new Date().getFullYear()} Shubham Hariyale</p>
+          <a href="#home">Back to top ↑</a>
+        </div>
+      </footer>
+    </>
+  )
+}

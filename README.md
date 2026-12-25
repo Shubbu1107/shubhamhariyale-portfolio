@@ -1,16 +1,32 @@
-# React + Vite
+# Shubham Hariyale — Software Engineering Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio for a C#/.NET software engineer, built with React and Vite.
 
-Currently, two official plugins are available:
+## Local development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+    npm install
+    npm run dev
 
-## React Compiler
+## Checks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+    npm run lint
+    npm run build
+    npm run preview
 
-## Expanding the ESLint configuration
+The production output is generated in `dist/`. Review locally before pushing the portfolio-v2 branch or publishing.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project visuals
+
+The stock control screenshot is a real development-environment capture. Additional actual project captures can be placed in `src/assets/projects/`:
+
+- `shubham-glass-house.webp`
+- `mslr-voting.webp`
+
+PNG, JPEG and WebP are supported; the base filename must match. Missing screenshots are omitted rather than replaced with fabricated visuals. Do not include confidential data in screenshots.
+
+The current CV is served from `public/Shubham_Hariyale_Software_Engineer_CV.pdf`.
+The social-sharing image is `public/social-preview.png`.
+
+## Review before publishing
+
+Check the project descriptions, skill classifications, education dates, links, CV and mobile layout. Confirm that the photographs and screenshots are appropriate for public viewing. No deployment is required to review this version.
